@@ -4,8 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Affiliate Disclosure | Alokadvertisement</title>
-  <meta name="description" content="Affiliate Disclosure of Alokadvertisement - India’s Trusted Advertising Agency specializing in high-performance Affiliate Marketing.">
+  <meta name="description" content="Official Affiliate Disclosure of Alokadvertisement – Transparent affiliate marketing practices for deals, products and premium credit cards.">
+  
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
     * {
       margin: 0;
       padding: 0;
@@ -13,80 +16,78 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background-color: #f5f5f5;
-      color: #222;
-      line-height: 1.7;
-      font-size: 17px;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #fafafa;
+      color: #1a1a1a;
+      line-height: 1.75;
+      font-size: 16.5px;
     }
 
-    .container {
-      max-width: 820px;
+    .page-wrapper {
+      max-width: 860px;
       margin: 0 auto;
-      padding: 40px 25px 80px;
-      background-color: #f5f5f5;
+      padding: 0 24px 100px;
     }
 
-    /* ========== LOGO + BRAND ========== */
-    .brand-header {
+    /* ========== HEADER / LOGO ========== */
+    header {
+      padding: 48px 0 36px;
       text-align: center;
-      margin-bottom: 45px;
-      padding-bottom: 25px;
-      border-bottom: 1px solid #ddd;
+      border-bottom: 1px solid #e5e5e5;
+      margin-bottom: 50px;
     }
 
-    .logo-text {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 36px;
+    .logo {
+      width: 72px;
+      height: 72px;
+      object-fit: contain;
+      margin-bottom: 16px;
+    }
+
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 32px;
       font-weight: 700;
       color: #111;
-      letter-spacing: -0.8px;
+      letter-spacing: -0.5px;
       margin-bottom: 6px;
     }
 
-    .logo-tagline {
-      font-size: 14px;
+    .brand-tagline {
+      font-size: 13px;
       color: #666;
-      letter-spacing: 0.5px;
+      letter-spacing: 1.5px;
       text-transform: uppercase;
+      font-weight: 500;
     }
 
-    /* Agar actual logo image daalna ho toh yeh use karna */
-    /*
-    .logo-img {
-      max-width: 180px;
-      height: auto;
-      margin-bottom: 10px;
-    }
-    */
-
-    /* Top Dates */
-    .dates {
-      font-size: 16px;
-      color: #333;
-      margin-bottom: 40px;
-      line-height: 1.8;
+    /* ========== DATES ========== */
+    .meta {
+      font-size: 14.5px;
+      color: #555;
+      margin-bottom: 42px;
+      line-height: 1.9;
     }
 
-    /* Main Title */
-    .main-title {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 38px;
+    /* ========== MAIN TITLE ========== */
+    .page-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 36px;
       font-weight: 700;
+      color: #111;
       text-align: center;
-      margin-bottom: 45px;
-      letter-spacing: -0.5px;
-      color: #111;
+      margin-bottom: 48px;
+      letter-spacing: -0.6px;
     }
 
-    /* Section Headings */
+    /* ========== CONTENT ========== */
     h2 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 26px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 24px;
       font-weight: 700;
-      margin-top: 50px;
-      margin-bottom: 20px;
       color: #111;
+      margin-top: 52px;
+      margin-bottom: 18px;
       letter-spacing: -0.3px;
     }
 
@@ -97,111 +98,125 @@
 
     strong {
       font-weight: 600;
-    }
-
-    /* ========== FOOTER ========== */
-    footer {
-      margin-top: 90px;
-      padding-top: 40px;
-      border-top: 1px solid #ccc;
-      text-align: center;
-    }
-
-    .footer-brand {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 22px;
-      font-weight: 700;
-      margin-bottom: 6px;
       color: #111;
     }
 
-    .footer-tagline {
-      font-size: 13px;
-      color: #666;
-      margin-bottom: 28px;
-      letter-spacing: 0.3px;
+    /* ========== FOOTER (3-LINE) ========== */
+    footer {
+      margin-top: 100px;
+      padding-top: 48px;
+      border-top: 1px solid #e0e0e0;
+      text-align: center;
     }
 
-    .footer-links {
+    /* Line 1 */
+    .footer-line1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: #111;
+      margin-bottom: 6px;
+    }
+
+    .footer-line1 span {
+      display: block;
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      font-weight: 500;
+      color: #777;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+
+    /* Line 2 - Links */
+    .footer-line2 {
+      margin: 28px 0 26px;
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 16px 26px;
-      margin-bottom: 30px;
+      gap: 14px 28px;
     }
 
-    .footer-links a {
+    .footer-line2 a {
       color: #333;
       text-decoration: none;
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 500;
-      transition: color 0.2s;
+      transition: all 0.2s ease;
     }
 
-    .footer-links a:hover {
+    .footer-line2 a:hover {
       color: #000;
       text-decoration: underline;
     }
 
-    .copyright {
+    /* Line 3 */
+    .footer-line3 {
       font-size: 13px;
-      color: #777;
+      color: #888;
     }
 
     /* Responsive */
-    @media (max-width: 600px) {
-      .logo-text {
+    @media (max-width: 640px) {
+      .brand-name {
+        font-size: 26px;
+      }
+      .page-title {
         font-size: 28px;
       }
-      .main-title {
-        font-size: 30px;
-      }
       h2 {
-        font-size: 22px;
+        font-size: 21px;
       }
-      .container {
-        padding: 30px 18px 60px;
+      .page-wrapper {
+        padding: 0 18px 70px;
+      }
+      header {
+        padding: 36px 0 28px;
       }
     }
   </style>
 </head>
 <body>
-  <div class="container">
+  <div class="page-wrapper">
 
-    <!-- LOGO + BRAND NAME -->
-    <div class="brand-header">
-      <!-- Agar aapke paas logo image hai toh neeche wali line uncomment karke image ka path daal dena -->
-      <!-- <img src="logo.png" alt="Alokadvertisement Logo" class="logo-img"> -->
+    <!-- HEADER WITH LOGO -->
+    <header>
+      <!-- Logo: GitHub pe "logo.png" naam se upload karna -->
+      <img src="logo.png" alt="Alokadvertisement Logo" class="logo" onerror="this.style.display='none'">
+      
+      <div class="brand-name">Alokadvertisement</div>
+      <div class="brand-tagline">India’s Trusted Advertising Agency</div>
+    </header>
 
-      <div class="logo-text">Alokadvertisement</div>
-      <div class="logo-tagline">India’s Trusted Advertising Agency</div>
-    </div>
-
-    <div class="dates">
+    <!-- DATES -->
+    <div class="meta">
       Effective Date: March 08, 2026<br>
       Last Updated: December 21, 2026
     </div>
 
-    <h1 class="main-title">AFFILIATE DISCLOSURE</h1>
+    <!-- TITLE -->
+    <h1 class="page-title">Affiliate Disclosure</h1>
 
+    <!-- CONTENT -->
     <p>We curate and share the best deals on fashion, gadgets, lifestyle products, and more from Amazon, Flipkart, Myntra, and other leading platforms — complete with features, pros/cons, benefits, and direct shopping links.</p>
 
     <p>Additionally, we provide everything available within affiliate marketing — including all kinds of deals, offers, products, services, and best & premium credit cards — so that our audience can get complete access to all available opportunities.</p>
 
-    <h2>QUICK SUMMARY</h2>
+    <h2>Quick Summary</h2>
     <p>We use affiliate links. If you make a purchase through our links, we may earn a small commission at no extra cost to you. We only recommend products we genuinely trust and believe offer real value to our audience.</p>
 
-    <h2>TRANSPARENCY & COMPLIANCE</h2>
+    <h2>Transparency & Compliance</h2>
     <p>We fully comply with ASCI Guidelines (updated as of April 2025), Consumer Protection Act 2019, CCPA rules (where applicable), and FTC Endorsement Guides (2023). All material connections — including commissions, free products, or other perks — are disclosed clearly and upfront in plain language near the relevant links or content.</p>
 
-    <h2>OUR CHANNELS</h2>
+    <h2>Our Channels</h2>
     <p>On our YouTube channel, Facebook page, Instagram page, Telegram channel, WhatsApp, and X (Twitter) account — all shopping links are affiliate links (Amazon Associates, Flipkart Affiliate, etc.). Commissions may be earned on qualifying purchases, but your price, discount, and offer remain exactly the same.</p>
 
-    <h2>AFFILIATE PROGRAMS</h2>
+    <h2>Affiliate Programs</h2>
     <p><strong>Amazon Associates:</strong> We earn from qualifying purchases. Amazon and its logo are trademarks of Amazon.com, Inc. or its affiliates.</p>
     <p><strong>Other Programs:</strong> Flipkart Affiliate, Myntra, Ajio, Nykaa, and similar platforms.</p>
 
-    <h2>KEY POINTS</h2>
+    <h2>Key Points</h2>
     <p>Our recommendations are independent, unbiased, and based on quality, price, relevance, and real value.</p>
     <p>Commissions help support free content creation, research, updates, and exclusive deal sharing.</p>
     <p>Any sponsored content (if any) will be clearly marked as Sponsored or Prayojit.</p>
@@ -209,27 +224,32 @@
     <p>Always verify details on the official retailer website before purchasing.</p>
     <p>We assume no liability for third-party issues, product defects, delivery, or customer service.</p>
 
-    <h2>QUESTIONS?</h2>
-    <p>Email: Alokadvertisement@gmail.com<br>
+    <h2>Questions?</h2>
+    <p>Email: <strong>Alokadvertisement@gmail.com</strong><br>
     Or message us directly on our channels.</p>
 
-    <p style="margin-top: 40px;"><strong>Thank you for your trust!</strong><br>
-    Shop smart, save big!</p>
+    <p style="margin-top: 36px;"><strong>Thank you for your trust.</strong><br>
+    Shop smart, save big.</p>
 
-    <!-- FOOTER -->
+    <!-- ========== 3-LINE FOOTER ========== -->
     <footer>
-      <div class="footer-brand">Alokadvertisement</div>
-      <div class="footer-tagline">India’s Trusted Advertising Agency</div>
-
-      <div class="footer-links">
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms-and-conditions.html">Terms & Conditions</a>
-        <a href="copyright-notice.html">Copyright Notice</a>
-        <a href="refund-return-disclaimer.html">Refund & Return Disclaimer</a>
-        <a href="general-disclaimer.html">General Disclaimer</a>
+      <!-- Line 1 -->
+      <div class="footer-line1">
+        Alokadvertisement
+        <span>India’s Trusted Advertising Agency</span>
       </div>
 
-      <div class="copyright">
+      <!-- Line 2 - Links -->
+      <div class="footer-line2">
+        <a href="affiliate-privacy-policy.html">Privacy Policy</a>
+        <a href="affiliate-terms.html">Terms & Conditions</a>
+        <a href="affiliate-copyright.html">Copyright Notice</a>
+        <a href="affiliate-refund-disclaimer.html">Refund & Return</a>
+        <a href="affiliate-general-disclaimer.html">General Disclaimer</a>
+      </div>
+
+      <!-- Line 3 -->
+      <div class="footer-line3">
         © 2026 Alokadvertisement. All Rights Reserved.
       </div>
     </footer>
